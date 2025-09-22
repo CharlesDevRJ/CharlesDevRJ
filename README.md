@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Front-End`**
 
-Me chamo Charles Souza, tenho 34 anos e sou natural do Rio de Janeiro. Formado em Análise e Desenvolvimento de Sistemas . Sou apaixonado por tecnologia e trabalho a 17 anos na área, estou em busca de uma oportunidade na área de desenvolvimento.
+Me chamo Charles Souza, tenho 34 anos e sou natural do Rio de Janeiro. Formado em Análise e Desenvolvimento de Sistemas . Sou apaixonado por tecnologia e trabalho a 17 anos na área, porém com desenvolvimento estou à um ano.
 
 <p align="left">
     <a href="https://github.com/CharlesDevRj?tab=repositories&sort=stargazers">
